@@ -49,8 +49,7 @@
       "autoIncrement": true,
       "channel": "production",
       "env": {
-        "APP_VARIANT": "production",
-        "GOOGLE_SERVICES_JSON": "@secret:GOOGLE_SERVICES_JSON"
+        "APP_VARIANT": "production"
       },
       "android": {
         "buildType": "app-bundle"
@@ -66,7 +65,7 @@
     "production": {
       "android": {
         "applicationId": "com.jiezhiyong.qachat",
-        "track": "production"
+        "track": "internal"
       }
     }
   }
